@@ -1,0 +1,23 @@
+# Copyrighted book: copy it onto each machine by hand
+*.pdf
+*.epub
+
+# Under chapter folders keep only source and text files, so built binaries stay out.
+# Add a pattern here if an exercise needs another file type.
+ch*/**
+!ch*/**/
+!ch*/**/*.go
+!ch*/**/*.md
+!ch*/**/*.txt
+!ch*/**/*.html
+
+# Binaries and scratch files elsewhere
+/main
+*.out
+*.test
+*.log
+
+# Machine-local settings
+.claude/settings.local.json
+.DS_Store
+*.swp
