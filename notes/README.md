@@ -8,3 +8,6 @@ Short notes on ideas and doubts that came up while working through the book. Sec
 - [dup1](dup1.md): counting duplicate lines
 - [Maps and make](maps-and-make.md): the minimum needed for now
 - [Editor completion](editor-completion.md): Go suggestions in Neovim
+- [Print function names](print-functions.md): why `%v` shows up literally
+- [io.Copy](io-copy.md): streaming versus reading everything
+- [A minimal web server](web-server.md): handlers, `ListenAndServe`, `Fprintf`, `%q`
